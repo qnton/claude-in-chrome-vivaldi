@@ -1,0 +1,5 @@
+# Built by update.py. Contains Anthropic's code, never commit it.
+extension/
+*.crx
+.DS_Store
+__pycache__/
